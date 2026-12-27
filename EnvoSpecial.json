@@ -56,7 +56,7 @@
           "cdn_url": "https://raw.githubusercontent.com/kaizenkentism/Custom-Texture-Tism-Special/main/jumpsfxedited-boost.mp3"
         },
         {
-          "name": "dafont???",
+          "name": "fonts",
           "replace_ids": [
             12187323909,
             12187320363,
@@ -72,7 +72,7 @@
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://raw.githubusercontent.com/kaizenkentism/Custom-Texture-Tism-Special/main/KGBlankSpaceSolid.ttf"
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/fonts/BradleyHand.otf"
         },
         {
           "name": "all hits with ding",
@@ -508,13 +508,13 @@
           "cdn_url": "https://raw.githubusercontent.com/kaizenkentism/Custom-Texture-Tism-Special/main/wiseoldmen.jpg"
         },
         {
-          "name": "replace slide sfx with trepang2",
+          "name": "slide",
           "replace_ids": [
             16737738420
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://raw.githubusercontent.com/kaizenkentism/Custom-Texture-Tism-Special/main/slidefinal.mp3"
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/sounds/sparkle.wav"
         },
         {
           "name": "change rank change sfx to uk shatter",
@@ -579,13 +579,13 @@
           "enabled": true
         },
         {
-          "name": "replace click with tetrio click",
+          "name": "click sound",
           "replace_ids": [
             177266782
           ],
           "mode": "cdn",
           "enabled": true,
-          "cdn_url": "https://raw.githubusercontent.com/kaizenkentism/Custom-Texture-Tism-Special/main/menu-confirm.mp3"
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/sounds/click-waterdrop.mp3"
         },
         {
           "name": "change matchmaking to tetrio",
