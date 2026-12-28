@@ -613,6 +613,15 @@
           "mode": "cdn",
           "enabled": true,
           "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/sky/solstice/v2/dn_v3.png"
+        },
+        {
+          "name": "Solstice Arena 1x1 Gold",
+          "replace_ids": [
+            7658055825
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/Solstice_Arena_1x1_Gold.png"
         }
       ]
     }

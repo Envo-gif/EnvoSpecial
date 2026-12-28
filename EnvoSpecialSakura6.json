@@ -613,6 +613,15 @@
           "mode": "cdn",
           "enabled": true,
           "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/sky/sakura/v3/dn.png"
+        },
+        {
+          "name": "Sakura Arena 1x1 Pink",
+          "replace_ids": [
+            7658055825
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/Sakura_Arena_1x1_Pink.png"
         }
       ]
     }

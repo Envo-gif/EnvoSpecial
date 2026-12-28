@@ -613,6 +613,15 @@
           "mode": "cdn",
           "enabled": true,
           "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/sky2/noir/dn.png"
+        },
+        {
+          "name": "Noir Arena 1x1 Black",
+          "replace_ids": [
+            7658055825
+          ],
+          "mode": "cdn",
+          "enabled": true,
+          "cdn_url": "https://raw.githubusercontent.com/Envo-gif/EnvoSpecial/main/Noir_Arena_1x1_Black.png"
         }
       ]
     }
